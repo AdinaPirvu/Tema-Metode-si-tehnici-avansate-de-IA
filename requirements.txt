@@ -17,3 +17,5 @@ pymongo>=4.5.0
 
 # Additional utilities
 python-dateutil>=2.8.2
+
+openpyxl
